@@ -1,0 +1,6 @@
+models/
+build/
+__pycache__/
+*.pyc
+# >100MB, GitHub limitini aşıyor; 'python -m zaman.render pompeii' ile yeniden üretilebilir
+output/*_uzun.mp4
